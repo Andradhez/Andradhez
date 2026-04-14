@@ -1,18 +1,19 @@
-💻 Desenvolvedor Front-end em construção
+💻 Desenvolvedor Front-end em evolução
 
-Atualmente focado em HTML e CSS em nível avançado, com domínio de estruturação de páginas, responsividade e organização de layouts modernos.
+Já concluí formação prática em HTML e CSS, com domínio de:
+- Estruturação semântica de páginas
+- Criação de layouts modernos e responsivos
+- Estilização com CSS (Flexbox, Grid e organização de código)
 
-Tenho como prioridade construir projetos práticos e evoluir com base em execução, não apenas teoria.
+Tenho foco em construir interfaces bem estruturadas, visualmente consistentes e adaptáveis a diferentes dispositivos.
 
-⚙️ Stack atual:
-HTML | CSS (Flexbox, Grid, responsividade)
+📈 Evoluindo constantemente com projetos práticos e desafios reais
 
-📈 Próximos passos:
-JavaScript e desenvolvimento de interfaces interativas
+🚀 Próximo passo:
+JavaScript e interatividade no Front-end
 
-🚀 Objetivo:
-Me tornar um desenvolvedor completo, com foco em performance, clareza de código e entrega consistente.
-
+🎯 Objetivo:
+Me consolidar como desenvolvedor Front-end, com foco em performance, clareza de código e entrega profissional.
 <!--
 **Andradhez/Andradhez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

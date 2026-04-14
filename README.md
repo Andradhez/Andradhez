@@ -24,17 +24,9 @@ Atualmente avançando para JavaScript e desenvolvimento de interfaces interativa
 
 ---
 
-📊 Estatísticas:
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Andradhez&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Andradhez&layout=compact&theme=tokyonight)
-
----
-
 📌 Objetivo:
 Me consolidar como desenvolvedor Front-end com foco em performance, clareza de código e entrega profissional.
-**Andradhez/Andradhez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
 
 

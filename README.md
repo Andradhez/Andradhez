@@ -1,30 +1,40 @@
-💻 Desenvolvedor Front-end em evolução
+# 👋 Olá, eu sou o Juliano (Andradhez)
 
-Já concluí formação prática em HTML e CSS, com domínio de:
+💻 Desenvolvedor Front-end em evolução, focado na construção de interfaces modernas, responsivas e bem estruturadas.
+
+Atualmente tenho domínio prático em:
+
+🚀 Tecnologias:
+<br>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+
+---
+
+🎯 Especialidades:
 - Estruturação semântica de páginas
-- Criação de layouts modernos e responsivos
-- Estilização com CSS (Flexbox, Grid e organização de código)
+- Layouts responsivos
+- Flexbox e Grid
+- Organização de CSS (código limpo e reutilizável)
 
-Tenho foco em construir interfaces bem estruturadas, visualmente consistentes e adaptáveis a diferentes dispositivos.
+---
 
-📈 Evoluindo constantemente com projetos práticos e desafios reais
+📈 Em evolução:
+Atualmente avançando para JavaScript e desenvolvimento de interfaces interativas.
 
-🚀 Próximo passo:
-JavaScript e interatividade no Front-end
+---
 
-🎯 Objetivo:
-Me consolidar como desenvolvedor Front-end, com foco em performance, clareza de código e entrega profissional.
-<!--
+📊 Estatísticas:
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Andradhez&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Andradhez&layout=compact&theme=tokyonight)
+
+---
+
+📌 Objetivo:
+Me consolidar como desenvolvedor Front-end com foco em performance, clareza de código e entrega profissional.
 **Andradhez/Andradhez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
